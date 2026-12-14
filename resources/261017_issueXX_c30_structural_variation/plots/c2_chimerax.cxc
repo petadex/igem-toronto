@@ -1,0 +1,12 @@
+# ChimeraX: open from the experiment folder
+open data/c2/analysis/ref_rmsf.pdb
+color bfactor palette #cde2fb:#3987e5:#0d366b range 0,8 noValueColor #ecebe7
+cartoon style width 1.6 thick 0.4
+show :126 | :181 | :194 atoms
+style :126 | :181 | :194 stick
+color :126 | :181 | :194 & C #0b0b0b
+label :126 | :181 | :194 residues text "{0.name}{0.number}" height 1.2
+lighting soft
+graphics silhouettes true
+set bgColor white
+save plots/c2_structure_rmsf.png width 1600 supersample 3

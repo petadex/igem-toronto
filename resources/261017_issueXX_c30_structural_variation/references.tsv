@@ -1,0 +1,43 @@
+component	n_c30	hmm_majority_call	hmm_majority_frac	reference	ref_catalytic	ref_domain	n_hit_reference	median_pident	n_with_any_hit	why	runner_up
+22	4972	SDH	0.63	PL146	S99,D231,H260	alpha/beta hydrolase	1082	29.1	3058	most hits with matching catalytic letters	PL64:735;PL63:436
+1	3033	SDH	0.8	PL184	S78,D177,H207	alpha/beta hydrolase	165	24.6	1787	most hits with matching catalytic letters	PL184:165;PL185:132
+11	2424	HDS	0.27	PL59	H81,D118,S198	Trypsin-like serine protease	445	27.9	445	most hits with matching catalytic letters	
+43	1970	SK	0.7	PL165	S68,K71,Y160	DD-peptidase/beta-lactamase	1533	26.1	1724	most hits; reference lists extra catalytic residues	PL70:125;PL71:54
+21	1569	DHS	0.74	PL66	D32,H62,S215	Peptidase S8/S53 domain	1149	27.1	1149	most hits with matching catalytic letters	
+6	1391	SDH	0.62	PL64	S114,D242,H270	alpha/beta hydrolase	639	29.4	989	most hits with matching catalytic letters	PL146:162;PL63:72
+23	1167	SDH	0.6	PL187	S127,D230,H262	alpha/beta hydrolase	278	26.0	1023	most hits with matching catalytic letters	PL115:279;PL187:278
+40	954	SDH	0.75	PL77	S136,D272,H306	alpha/beta hydrolase	477	27.4	670	most hits with matching catalytic letters	PL185:49;PL184:36
+41	679	SK	0.84	PL70	S76,K79,Y195	DD-peptidase/beta-lactamase	341	26.1	616	most hits; reference lists extra catalytic residues	PL165:252;PL71:23
+32	618	SDH	0.76	PL63	S120,D247,H275	alpha/beta hydrolase	294	27.3	492	most hits with matching catalytic letters	PL146:92;PL64:50
+17	478	SDH	0.83	PL12	S30,D177,H180	SGNH hydrolase	265	26.2	265	most hits with matching catalytic letters	
+42	301	SK	0.86	PL52	S112,K115,Y215	DD-peptidase/beta-lactamase	193	24.7	251	most hits; reference lists extra catalytic residues	PL165:31;PL70:12
+10	298	KSS	0.62	PL51	S174,S150,K72	Amidase signature domain	264	29.6	264	most hits; catalytic letters differ, check by hand	
+33	291	SDH	0.3	PL92	S108,D132,H273	alpha/beta hydrolase	144	26.7	243	most hits with matching catalytic letters	PL64:37;PL146:34
+38	276	SDH	0.89	PL14	S110,D158,H190	alpha/beta hydrolase	99	25.2	158	most hits with matching catalytic letters	PL595:32;PL182:8
+8	258	SK	0.66	PL71	S68,K71,Y157	DD-peptidase/beta-lactamase	216	27.1	243	most hits; reference lists extra catalytic residues	PL165:22;PL70:5
+36	190	SDH	0.92	PL184	S78,D177,H207	alpha/beta hydrolase	131	25.3	160	most hits with matching catalytic letters	PL185:19;PL146:3
+16	140	EH	0.46	PL110	K170,H201	oxygenase-like	91	24.2	91	most hits; catalytic letters differ, check by hand	
+26	131	SDH	0.89	PL62	S109,D159,H182	alpha/beta hydrolase	71	29.6	120	most hits with matching catalytic letters	PL535:36;PL94:6
+31	128	SDH	0.78	PL595	S193,D268,H333	alpha/beta hydrolase	90	26.9	122	most hits with matching catalytic letters	PL96:28;PL120:2
+39	104	SDH	0.88	PL185	S93,D193,H223	alpha/beta hydrolase	63	26.1	96	most hits with matching catalytic letters	PL184:28;PL119:2
+2	101	SDH	0.73	PL79	S126,D181,H194	alpha/beta hydrolase	49	30.6	49	most hits with matching catalytic letters	
+9	99	T	0.94	PL53	T267	L-amino peptidase D-ALA esterase/amidase	72	34.3	72	most hits with matching catalytic letters	
+14	98	HCH	0.68	PL558	H453,H455,H497,H499	cupredoxins - blue copper proteins	75	34.0	75	most hits; catalytic letters differ, check by hand	
+19	78	EHH	0.32	PL145	E38,W131,H263	Glycoside hydrolase/deacetylase	68	27.9	68	most hits; catalytic letters differ, check by hand	
+37	70	SDH	1.0	PL182	S116,D201,H237	alpha/beta hydrolase	59	25.0	66	most hits with matching catalytic letters	PL121:2;PL185:1
+12	69	HDS	0.97	PL557	H220,D246,S323	Trypsin-like serine protease	60	28.0	60	most hits with matching catalytic letters	
+5	63	SDH	1.0	PL535	S128,D241,H265	alpha/beta hydrolase	58	35.5	59	most hits with matching catalytic letters	PL102:1
+3	60	CDH	0.22	PL85	C183,D355,H388	alpha/beta hydrolase	36	25.1	38	most hits with matching catalytic letters	PL88:1;PL535:1
+35	55	SDH	0.78	PL214	S165,D242,H298	alpha/beta hydrolase	25	29.9	53	most hits with matching catalytic letters	PL214:25;PL184:2
+15	44	CCH	1.0	PL107	C207,C210,H211	Cytochrome c-like	40	48.3	40	most hits with matching catalytic letters	
+25	31	SDH	0.87	PL102	S129,D330,H372	alpha/beta hydrolase	31	28.6	31	most hits with matching catalytic letters	
+20	27	SDH	0.85	PL458	S171,D224,H254	alpha/beta hydrolase	10	25.9	25	most hits with matching catalytic letters	PL1:7;PL120:6
+29	21	SDH	0.81	PL96	S163,D240,H325	alpha/beta hydrolase	14	30.6	19	most hits with matching catalytic letters	PL595:5
+7	10	SDH	1.0	PL41	S130,D212,H249	alpha/beta hydrolase	10	32.4	10	most hits with matching catalytic letters	
+24	10	SDH	1.0	PL73	S232,D350,H373	alpha/beta hydrolase	10	31.4	10	most hits with matching catalytic letters	
+27	7	SDH	0.86	PL98	S39,D121,H155	alpha/beta hydrolase	7	27.8	7	most hits with matching catalytic letters	
+30	6	SDH	0.83	PL96	S163,D240,H325	alpha/beta hydrolase	3	30.4	4	most hits with matching catalytic letters	PL595:1
+4	5	SDH	0.8	PL47	S184,D232,H290	alpha/beta hydrolase	4	34.5	5	most hits with matching catalytic letters	PL46:1
+28	4	SDH	0.75	PL91	S320,D592,H628	alpha/beta hydrolase	4	33.8	4	most hits with matching catalytic letters	
+18	3	SDH	0.67	PL72	S172,D300,H386	alpha/beta hydrolase	3	27.8	3	most hits with matching catalytic letters	
+34	2	SSH	0.5	PL94	S174,D280,H344	alpha/beta hydrolase	2	100.0	2	most hits; catalytic letters differ, check by hand	
